@@ -1,0 +1,37 @@
+{
+  "dedact.py": {
+    "mtime": 1784741319.6356764,
+    "ast_hash": "0a5b62ab478b925aa46f45a09bee3991",
+    "semantic_hash": ""
+  },
+  "main.py": {
+    "mtime": 1784739553.3847098,
+    "ast_hash": "e266e2c1615e40a0d8d7f1e296febff1",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1784739553.3847098,
+    "ast_hash": "fc7dce698824137a4cb3ea8f718550c5",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1784739553.3907099,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  ".opencode/opencode.json": {
+    "mtime": 1784741817.0412369,
+    "ast_hash": "abcc8b9dcd80bca5f9dde6d9f0c3ae79",
+    "semantic_hash": ""
+  },
+  ".opencode/plugins/graphify.js": {
+    "mtime": 1784741817.0411282,
+    "ast_hash": "3ea725724bc8ebe483c9f13d6aa1124f",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1784741817.0408132,
+    "ast_hash": "6a47d64fcc136324ca395065a707ef76",
+    "semantic_hash": ""
+  }
+}
